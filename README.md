@@ -1,4 +1,4 @@
-see example site here [https://ericabooth.github.io/Webdoc2_Example_Site/](https://ericabooth.github.io/Webdoc2_Example_Site/)
+Example site built with `webdoc2`: <https://ericabooth.github.io/Webdoc2_Example_Site/>
 
 
 

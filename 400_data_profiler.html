@@ -611,7 +611,7 @@ Median, p10, p90 of the comparable dollar price, by service category and provide
 
 </samp></pre>
 <h2 id="explore-the-data-interactively-price-by-care-setting-and-code-system-sparkta">Explore the data interactively: price by care setting and code system (sparkta)</h2>
-<p>The static tables above answer fixed questions; this widget lets you ask your own. Built with the team&#39;s <code>sparkta</code>, it charts the median comparable price by <b>care setting</b> (inpatient vs outpatient) &mdash; a dimension the tables do not split &mdash; and re-draws live as you filter by <b>code system</b> (CPT / HCPCS / MS-DRG), provider type, and service category. <b>Why run it:</b> a fast way to PROFILE whether the data behaves sensibly across structural dimensions we filter on but rarely chart &mdash; inpatient prices should dwarf outpatient, and MS-DRG (whole-stay) prices should dwarf CPT line items &mdash; so an analyst can sanity-check the extract and spot a slice worth a closer look. The collapsible stats panel (N, median, spread) updates with every filter. (Representative ~40k-row sample of the comparable prices so the page stays light; the full data is in <code>02_cleaned/</code>.)</p>
+<p>The static tables above answer fixed questions; this widget lets you ask your own. Built with <code>sparkta</code> (Fahad Mirza), it charts the median comparable price by <b>care setting</b> (inpatient vs outpatient) &mdash; a dimension the tables do not split &mdash; and re-draws live as you filter by <b>code system</b> (CPT / HCPCS / MS-DRG), provider type, and service category. <b>Why run it:</b> a fast way to PROFILE whether the data behaves sensibly across structural dimensions we filter on but rarely chart &mdash; inpatient prices should dwarf outpatient, and MS-DRG (whole-stay) prices should dwarf CPT line items &mdash; so an analyst can sanity-check the extract and spot a slice worth a closer look. The collapsible stats panel (N, median, spread) updates with every filter. (Representative ~40k-row sample of the comparable prices so the page stays light; the full data is in <code>02_cleaned/</code>.)</p>
 <p><iframe src="explore_care_setting.html" width="100%" height="640" style="border:1px solid #ddd;border-radius:6px" title="Interactive chart: price by care setting and code system"></iframe></p>
 <h2 id="multi-snapshot-readiness-time-trends">Multi-snapshot readiness (time trends)</h2>
 <p>These activate automatically once >=2 monthly pulls are stacked (append future runs, then re-run). With a single snapshot they are intentionally skipped.</p>
@@ -648,7 +648,7 @@ Median, p10, p90 of the comparable dollar price, by service category and provide
 <ul class="wd-list-dashed">
 <li>Cross-payer comparison — needs additional insurers (UnitedHealthcare, Aetna, Cigna) run through the same pipeline (one config file each).</li>
 <li>Volume / spending weighting and market concentration (HHI) — the files carry no utilization, so spending is not recoverable from negotiated rates alone (600 lists external-data options).</li>
-<li>Texas Senate / House legislative district — needs point geocoding, because ZIP codes cross district lines.</li>
+<li>An exact map by Texas Senate or House district needs point geocoding; page 600 shows an approximate one.</li>
 <li>A Clinical Lab Fee Schedule percent-of-Medicare for lab codes — the CLFS file URL still needs confirming, so the 8 lab codes currently lack a Medicare benchmark.</li>
 </ul>
 </body>

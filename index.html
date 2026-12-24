@@ -412,28 +412,27 @@ document.addEventListener('DOMContentLoaded', function () {
 <ul class="wd-list-dashed">
 <li><b>Unit of analysis:</b> one row of <code>bcbstx_prices.dta</code> = one DISTINCT negotiated price for a procedure in a network, with provider COUNTS (not volume).</li>
 <li><b>Scope:</b> BCBS Texas, both coverage segments, Texas providers (NPPES practice state = TX), a 93-code policy-team menu, plus a separate prescription-drug table.</li>
-<li><b>Key limits:</b> no claims/volume, no Medicare benchmark, no sub-state geography yet — see the feasibility matrix in 600.</li>
+<li><b>Key limits:</b> no claims or volume; see the feasibility matrix in 600.</li>
 </ul>
 <h2 id="the-pipeline-each-page-is-a-stata-do-file">The pipeline (each page is a Stata do-file)</h2>
 <ul class="wd-list-dashed">
 <li><b><a href="100_data_download.html">100 Download</a></b> — Python pulls + filters the MRFs into <code>01_raw/_extracted/</code> (guarded; won&#39;t re-pull on a rebuild)</li>
 <li><b><a href="200_data_management.html">200 Management</a></b> — import CSVs, attach the service menu, build the analytic <code>.dta</code></li>
-<li><b><a href="300_labels.html">300 Labels</a></b> — plain-English variable + value labels</li>
+<li><b><a href="300_labels.html">300 Labels</a></b> — variable and value labels in everyday words</li>
 <li><b><a href="400_data_profiler.html">400 Profiler</a></b> — coverage, data-quality, descriptive profiling (multi-snapshot ready)</li>
 <li><b><a href="500_aggregation.html">500 Aggregation</a></b> — price-summary tables (median, dispersion) per service</li>
 <li><b><a href="600_analysis.html">600 Analysis</a></b> — price-variation analyses, shoppable case studies, feasibility matrix, expansion menu</li>
-<li><b><a href="help.html">Help</a></b> — how this archive + webdoc2 work</li>
+<li><b><a href="help.html">Help</a></b> — how this site was built</li>
 </ul>
 <h2 id="reference-documents">Reference documents</h2>
 <ul class="wd-list-dashed">
 <li><a href="guide/bcbstx_price_transparency_guide.pdf">Data download, cleaning &amp; analysis guide (PDF)</a></li>
-<li><a href="data_dictionary.csv">Data dictionary (every variable, plain English)</a></li>
+<li><a href="data_dictionary.csv">Data dictionary (every variable, in everyday words)</a></li>
 <li><a href="data_elements_menu.csv">Data-elements menu (policy-team review)</a></li>
 <li><a href="build_vs_buy.md">Build-vs-buy memo (aggregator options)</a></li>
 <li><a href="03_output/feasibility_matrix.csv">Analysis feasibility matrix</a></li>
 </ul>
 <h2 id="inventory-snapshot">Inventory snapshot</h2>
-<p>Auto-generated at build time from <code>_datashare/Insurance_PriceTransparency/BCBSTX</code>.</p>
 <pre id="stlog-1" class="stlog"><samp><span class="stinp">. di as txt "02_cleaned/  (analytic .dta)"</span>
 02_cleaned/  (analytic .dta)
 
@@ -488,6 +487,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
 </samp></pre>
 <h2 id="built">Built</h2>
-<p>Last rebuilt <code>31 May 2026 18:56:32</code> by <code>ericbooth</code>.</p>
+<p>Last rebuilt 31 May 2026.</p>
 </body>
 </html>

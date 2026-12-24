@@ -402,10 +402,10 @@ document.addEventListener('DOMContentLoaded', function () {
 </div></div></nav>
 <style>pre,.stlog,samp{white-space:pre !important;overflow-x:auto;display:block;font-size:0.8rem;line-height:1.25}table.tbl{font-size:0.85rem}</style>
 <h1 id="300-labels">300. Labels</h1>
-<p>Plain-English labels for every variable in the three analytic tables. Same wording as <code>_documentation/data_dictionary.csv</code>.</p>
+<p>Readable labels for every variable in the three analytic tables. Same wording as <code>_documentation/data_dictionary.csv</code>.</p>
 <div id="wd-toc" class="wd-toc-wrap" data-wd-depth="2"><strong class="wd-toc-title">Contents</strong></div>
 <h2 id="what-this-step-does-and-why">What this step does (and why)</h2>
-<p>A Stata variable can carry a human-readable LABEL (and dataset NOTES) so the file explains itself to the next analyst. This step attaches a plain-English label to every variable and writes a few dataset-level notes; it does NOT change any data values. Example: the bare variable name <code>negotiated_amount</code> gains the label "Negotiated price (US dollars; a percent when rate_basis=percentage)". A couple of numeric flags also get VALUE labels (e.g., <code>is_evergreen</code> shows "1 Yes" / "0 No" instead of 1/0).</p>
+<p>A Stata variable can have a human-readable LABEL (and dataset NOTES) so the file explains itself to the next analyst. This step attaches a readable label to every variable and writes a few dataset-level notes; it does NOT change any data values. Example: the bare variable name <code>negotiated_amount</code> gains the label "Negotiated price (US dollars; a percent when rate_basis=percentage)". A couple of numeric flags also get VALUE labels (e.g., <code>is_evergreen</code> shows "1 Yes" / "0 No" instead of 1/0).</p>
 <p>The same wording is kept in <code>_documentation/data_dictionary.csv</code> so the data, the labels, and the dictionary always agree. After this step runs, a few examples of what each variable then means:</p>
 <ul class="small">
 <li><code>negotiated_amount</code> &rarr; "Negotiated price (US dollars; a percent when rate_basis=percentage)"</li>
@@ -414,11 +414,10 @@ document.addEventListener('DOMContentLoaded', function () {
 <li><code>region</code> &rarr; "Texas Public Health Region (from provider practice location)"</li>
 </ul>
 <h2 id="medical-prices-table">Medical prices table</h2>
-<p>Result — every variable in the medical prices table now carries a plain-English label (and the dataset carries the scope notes above). Click to see the labeled variable list.</p>
+<p>Result — every variable in the medical prices table now has a readable label (and the dataset has the scope notes above). Click to see the labeled variable list.</p>
 <div class="mb-4"> <div class="accordion" id="accordionExample"> <div class="accordion-item"> <h2 class="accordion-header"> <button class="accordion-button collapsed text-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapse7" aria-expanded="false" aria-controls="collapse7"> <small>Click to view code</small> </button></h2> <div id="collapse7" class="accordion-collapse collapse" data-bs-parent="#accordionExample"><div class="accordion-body">
 <pre id="stlog-1" class="stlog"><samp><span class="stinp">.     describe</span>
 
-Contains data from <span class="stres">_datashare/Insurance_PriceTransparency/BCBSTX/02_cleaned/bcbstx_prices.dta</span>
  Observations:<span class="stres">     2,097,564                  BCBS Texas negotiated prices (1 row = 1 distinct price). See</span>
 <span class="stres">                                                300_labels.do.</span>
     Variables:<span class="stres">            33                  31 May 2026 18:55</span>
@@ -486,7 +485,6 @@ Dataset notes:
 <div class="mb-4"> <div class="accordion" id="accordionExample"> <div class="accordion-item"> <h2 class="accordion-header"> <button class="accordion-button collapsed text-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapse8" aria-expanded="false" aria-controls="collapse8"> <small>Click to view code</small> </button></h2> <div id="collapse8" class="accordion-collapse collapse" data-bs-parent="#accordionExample"><div class="accordion-body">
 <pre id="stlog-2" class="stlog"><samp><span class="stinp">.     describe</span>
 
-Contains data from <span class="stres">_datashare/Insurance_PriceTransparency/BCBSTX/02_cleaned/bcbstx_rx_prices.dta</span>
  Observations:<span class="stres">     1,198,555                  BCBS Texas prescription-drug negotiated prices (1 row = 1 distinct NDC</span>
 <span class="stres">                                                price).</span>
     Variables:<span class="stres">            17                  31 May 2026 18:55</span>
@@ -523,7 +521,6 @@ Sorted by:
 <div class="mb-4"> <div class="accordion" id="accordionExample"> <div class="accordion-item"> <h2 class="accordion-header"> <button class="accordion-button collapsed text-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapse9" aria-expanded="false" aria-controls="collapse9"> <small>Click to view code</small> </button></h2> <div id="collapse9" class="accordion-collapse collapse" data-bs-parent="#accordionExample"><div class="accordion-body">
 <pre id="stlog-3" class="stlog"><samp><span class="stinp">.     describe</span>
 
-Contains data from <span class="stres">_datashare/Insurance_PriceTransparency/BCBSTX/02_cleaned/bcbstx_provider_org_directory.dta</span>
  Observations:<span class="stres">       192,438                  BCBS Texas — Texas organizations by network (network-membership</span>
 <span class="stres">                                                directory; raw).</span>
     Variables:<span class="stres">             5                  31 May 2026 18:55</span>
